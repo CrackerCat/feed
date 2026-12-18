@@ -14,6 +14,10 @@
 - 🌟 👤 [1orz](https://github.com/1orz) Starred [makecindy/cindy](https://github.com/makecindy/cindy)
   > Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。
 
+### [5ec1cff](https://github.com/5ec1cff)
+- 🍴 👤 [5ec1cff](https://github.com/5ec1cff) Forked [Asterisk4Magisk/AsteriskMETA](https://github.com/Asterisk4Magisk/AsteriskMETA) to [5ec1cff/AsteriskMETA](https://github.com/5ec1cff/AsteriskMETA)
+  > Android Mihomo/Meow GUI client.
+
 ### [AbrahamPaulJ](https://github.com/AbrahamPaulJ)
 - 🌟 👤 [AbrahamPaulJ](https://github.com/AbrahamPaulJ) Starred [Pixfanthav/Kengine](https://github.com/Pixfanthav/Kengine)
   > Inference engine of the Kroma app: runs diffusion and text models on the Hexagon NPU of Snapdragon p...
@@ -32,9 +36,13 @@
 - 🌟 👤 [BaaRai](https://github.com/BaaRai) Starred [malmhq/malm](https://github.com/malmhq/malm)
   > Open-source evals: watch Claude Code, Codex and OpenCode use your CLI or MCP server
 
-### [Become-ILLUSORY](https://github.com/Become-ILLUSORY)
-- 🌟 👤 [Become-ILLUSORY](https://github.com/Become-ILLUSORY) Starred [Bai-2008/Hassle-Kam-CN](https://github.com/Bai-2008/Hassle-Kam-CN)
-  > 原作者授权中文版 Hassle Kam.｜哈苏风格相机：XPAN 65:24 宽幅 / X2D II 4:3 · LUNA.4I 影像算法 · 胶片滤镜与 3D LUT · 电影感相框 · 桌面小部件
+### [BenjiTrapp](https://github.com/BenjiTrapp)
+- 🚀 👤 [BenjiTrapp](https://github.com/BenjiTrapp) Made [BenjiTrapp/RaccoonsDen](https://github.com/BenjiTrapp/RaccoonsDen) public
+  > 🦝Decentralised Peer-to-peer command and control (C2) framework for Adversarial Simulation 
+- 🌟 👤 [BenjiTrapp](https://github.com/BenjiTrapp) Starred [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit)
+  > Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles...
+- 🌟 👤 [BenjiTrapp](https://github.com/BenjiTrapp) Starred [BenjiTrapp/RaccoonsDen](https://github.com/BenjiTrapp/RaccoonsDen)
+  > 🦝Decentralised Peer-to-peer command and control (C2) framework for Adversarial Simulation 
 
 ### [Big-fat-dog](https://github.com/Big-fat-dog)
 - 🌟 👤 [Big-fat-dog](https://github.com/Big-fat-dog) Starred [kkkbbb/rustFrida](https://github.com/kkkbbb/rustFrida)
@@ -54,10 +62,6 @@
 - 🌟 👤 [Col-E](https://github.com/Col-E) Starred [valeria-org/bitwright](https://github.com/valeria-org/bitwright)
   > Bit-vector expression simplifier for binary analysis and deobfuscation
 
-### [ColdWindScholar](https://github.com/ColdWindScholar)
-- 🌟 👤 [ColdWindScholar](https://github.com/ColdWindScholar) Starred [DigitalisX64/platform_frameworks_libs_binary_translation](https://github.com/DigitalisX64/platform_frameworks_libs_binary_translation)
-  > The DigitalisX64 main implementation based on Berberis framework
-
 ### [Cossack9989](https://github.com/Cossack9989)
 - 🌟 👤 [Cossack9989](https://github.com/Cossack9989) Starred [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
   >  A high-performance distributed file system designed to address the challenges of AI training and in...
@@ -71,6 +75,11 @@
   > BootROM dumps from misc SoCs
 - 🌟 👤 [Cr4sh](https://github.com/Cr4sh) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
   > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
+
+### [Cracked5pider](https://github.com/Cracked5pider)
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [Vsimpro/tonkija](https://github.com/Vsimpro/tonkija)
+  > "Tonkija", (noun), is a Finnish word for someone who searches through trash, clutter, or unwanted ma...
+- 🌟 👤 [Cracked5pider](https://github.com/Cracked5pider) Starred [connormcgarr/DriverHotSwap_Example](https://github.com/connormcgarr/DriverHotSwap_Example)
 
 ### [DavidCarliez](https://github.com/DavidCarliez)
 - 🌟 👤 [DavidCarliez](https://github.com/DavidCarliez) Starred [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
@@ -97,6 +106,12 @@
 - 🍴 👤 [FANGG3](https://github.com/FANGG3) Forked [zhiyingzzhou/renewlet](https://github.com/zhiyingzzhou/renewlet) to [FANGG3/renewlet](https://github.com/FANGG3/renewlet)
   > Self-hosted subscription tracker for recurring renewals, with timezone-aware reminders, ten notifica...
 
+### [FareedKhan-dev](https://github.com/FareedKhan-dev)
+- 🌟 👤 [FareedKhan-dev](https://github.com/FareedKhan-dev) Starred [azakhary/humanoit](https://github.com/azakhary/humanoit)
+  > Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment des...
+- 🌟 👤 [FareedKhan-dev](https://github.com/FareedKhan-dev) Starred [google/GNM](https://github.com/google/GNM)
+  > An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+
 ### [FiYHer](https://github.com/FiYHer)
 - 🌟 👤 [FiYHer](https://github.com/FiYHer) Starred [Universal-Debloater-Alliance/universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation)
   > Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your pri...
@@ -116,22 +131,19 @@
   > Production-grade engineering skills for AI coding agents.
 - 🌟 👤 [FldBudin](https://github.com/FldBudin) Starred [Hitendra1632/skillworld](https://github.com/Hitendra1632/skillworld)
   > World's best skills. Updated every day.
+- 🌟 👤 [FldBudin](https://github.com/FldBudin) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
+### [GaoYuCan](https://github.com/GaoYuCan)
+- 🌟 👤 [GaoYuCan](https://github.com/GaoYuCan) Starred [pingdotgg/t3code](https://github.com/pingdotgg/t3code)
+  > The best way to control Claude Code, Codex and more from any computer or phone
 
 ### [Hamz-a](https://github.com/Hamz-a)
 - 🌟 👤 [Hamz-a](https://github.com/Hamz-a) Starred [karjok/dexunprotector](https://github.com/karjok/dexunprotector)
   > Best-effort reverse engineer static-first DEX recovery for DexProtector-protected Android apps. Offl...
 
-### [HdShare](https://github.com/HdShare)
-- 🌟 👤 [HdShare](https://github.com/HdShare) Starred [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit)
-  > Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-- 🌟 👤 [HdShare](https://github.com/HdShare) Starred [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui)
-  > Native desktop apps in Rust, rendered on the CPU.
-
-### [Howard20181](https://github.com/Howard20181)
-- 🍴 👤 [Howard20181](https://github.com/Howard20181) Forked [HChenX/VMware-Locale-Hook](https://github.com/HChenX/VMware-Locale-Hook) to [Howard20181/VMware-Locale-Hook](https://github.com/Howard20181/VMware-Locale-Hook)
-  > VMware 汉化工具
-- 🌟 👤 [Howard20181](https://github.com/Howard20181) Starred [HChenX/VMware-Locale-Hook](https://github.com/HChenX/VMware-Locale-Hook)
-  > VMware 汉化工具
+### [KHwang9883](https://github.com/KHwang9883)
+- 🌟 👤 [KHwang9883](https://github.com/KHwang9883) Starred [Ani-art826/tbj607f-mainline](https://github.com/Ani-art826/tbj607f-mainline)
+  > Mainline Linux port for Lenovo TB-J607F (SM7225/lagoon): self-written drivers, kernel patches, build...
 
 ### [KingJA](https://github.com/KingJA)
 - 🌟 👤 [KingJA](https://github.com/KingJA) Starred [challmy/Sharkode](https://github.com/challmy/Sharkode)
@@ -144,10 +156,20 @@
   > Zero-dependency native Gemini App HTTP/2 gateway, Antigravity plugin, MCP server, CLI & coding-agent...
 - 🌟 👤 [KingJA](https://github.com/KingJA) Starred [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)
   > Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%),...
+- 🌟 👤 [KingJA](https://github.com/KingJA) Starred [zexadev/gemini-web2api-go](https://github.com/zexadev/gemini-web2api-go)
+  > Gemini web → OpenAI-compatible + native Gemini API, self-hosted, no API key. Gemini 4 Argon from a p...
+
+### [Konano](https://github.com/Konano)
+- 🌟 👤 [Konano](https://github.com/Konano) Starred [jakemanger/whatmodel](https://github.com/jakemanger/whatmodel)
+  > Find the best AI models you can run
 
 ### [LLeavesG](https://github.com/LLeavesG)
 - 🍴 👤 [LLeavesG](https://github.com/LLeavesG) Forked [sai2fast/zword](https://github.com/sai2fast/zword) to [LLeavesG/zword](https://github.com/LLeavesG/zword)
   > The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answe...
+
+### [LasCC](https://github.com/LasCC)
+- 🌟 👤 [LasCC](https://github.com/LasCC) Starred [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+  > The #1 Open Source Pentest Harness
 
 ### [Laster-dev](https://github.com/Laster-dev)
 - 🌟 👤 [Laster-dev](https://github.com/Laster-dev) Starred [GaBoron/bible-rs](https://github.com/GaBoron/bible-rs)
@@ -169,6 +191,13 @@
 - 🌟 👤 [Lynnette177](https://github.com/Lynnette177) Starred [hanliang33-cyber/Tesla-CMD](https://github.com/hanliang33-cyber/Tesla-CMD)
   > Tesla firmware audit and fixed-marker USB command-path research notes.
 
+### [Lz1y](https://github.com/Lz1y)
+- 🌟 👤 [Lz1y](https://github.com/Lz1y) Starred [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant)
+  > A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Financ...
+
+### [M4cs](https://github.com/M4cs)
+- 🌟 👤 [M4cs](https://github.com/M4cs) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
 ### [MakrSas](https://github.com/MakrSas)
 - 🌟 👤 [MakrSas](https://github.com/MakrSas) Starred [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator)
   > A emulator that runs the samsung stock firmware of a phone without rom modifications.
@@ -176,6 +205,8 @@
   > iOS user space on Apple Silicon Mac, no CPU emulation. An independent fork of iDroid, with thanks to...
 - 🌟 👤 [MakrSas](https://github.com/MakrSas) Starred [everettjf/ipatool-rs](https://github.com/everettjf/ipatool-rs)
   > Experimental Rust rewrite combining ipatool and UnfairPlay workflows; preview binaries for Apple Sil...
+- 🌟 👤 [MakrSas](https://github.com/MakrSas) Starred [0400c3f00006e000/ounce-avatar-tool](https://github.com/0400c3f00006e000/ounce-avatar-tool)
+  > Simple tool to load custom profile icons on Switch 2
 
 ### [MartinKayJr](https://github.com/MartinKayJr)
 - 🌟 👤 [MartinKayJr](https://github.com/MartinKayJr) Starred [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)
@@ -183,9 +214,17 @@
 - 🌟 👤 [MartinKayJr](https://github.com/MartinKayJr) Starred [WawaNode/vps](https://github.com/WawaNode/vps)
   > WawaNode — 优质回国线路、流媒体与 AI 解锁、家宽住宅 IP 的云服务商｜官网营销页与落地页
 
+### [MinghaoLin2000](https://github.com/MinghaoLin2000)
+- 🌟 👤 [MinghaoLin2000](https://github.com/MinghaoLin2000) Starred [leos733/CVE-2026-113929](https://github.com/leos733/CVE-2026-113929)
+  > CVE-2026-113929: macOS syslogd root LPE via UID spoofing — analysis, PoC & first-hand reproduction o...
+
 ### [Mrack](https://github.com/Mrack)
 - 🌟 👤 [Mrack](https://github.com/Mrack) Starred [WindySha/iOSStore](https://github.com/WindySha/iOSStore)
   > Search, browse and download iOS apps from the App Store on Android, decrypt them offline with a Fair...
+
+### [Mrmiaomrzh](https://github.com/Mrmiaomrzh)
+- 🍴 👤 [Mrmiaomrzh](https://github.com/Mrmiaomrzh) Forked [Monica-Pass/Monica-for-Extension](https://github.com/Monica-Pass/Monica-for-Extension) to [Mrmiaomrzh/Monica-for-Extension](https://github.com/Mrmiaomrzh/Monica-for-Extension)
+  > Monica for Extension
 
 ### [Mufanc](https://github.com/Mufanc)
 - 🌟 👤 [Mufanc](https://github.com/Mufanc) Starred [shuishuipingan/qoder2api-hub](https://github.com/shuishuipingan/qoder2api-hub)
@@ -196,6 +235,10 @@
   > arm64-v8a, armeabi-v7a. upstream compliant driver for Linux 3.0 to 5.4+. check issues for guides
 - 🌟 👤 [N-X-T](https://github.com/N-X-T) Starred [maxsteeel/nomount](https://github.com/maxsteeel/nomount)
   > NoMount is a VFS (Virtual File System) path redirection framework for Android kernels.
+
+### [NEORUAA](https://github.com/NEORUAA)
+- 🍴 👤 [NEORUAA](https://github.com/NEORUAA) Forked [GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release) to [NEORUAA/OPPO-Pad-Mini-macOS-Release](https://github.com/NEORUAA/OPPO-Pad-Mini-macOS-Release)
+  > Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, b...
 
 ### [PPKunOfficial](https://github.com/PPKunOfficial)
 - 🌟 👤 [PPKunOfficial](https://github.com/PPKunOfficial) Starred [jatinchowdhury18/RTNeural](https://github.com/jatinchowdhury18/RTNeural)
@@ -216,6 +259,24 @@
 ### [RohitVerma882](https://github.com/RohitVerma882)
 - 🌟 👤 [RohitVerma882](https://github.com/RohitVerma882) Starred [tyron12233/codeassist-wireless-install](https://github.com/tyron12233/codeassist-wireless-install)
   > Installs CodeAssist's Runs through Shizuku or this phone's Wireless debugging (adb), for Android's d...
+
+### [Ryuchen](https://github.com/Ryuchen)
+- 🌟 👤 [Ryuchen](https://github.com/Ryuchen) Starred [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+  > from vibe coding to agentic engineering - practice makes claude perfect
+- 🌟 👤 [Ryuchen](https://github.com/Ryuchen) Starred [aquasecurity/trivy](https://github.com/aquasecurity/trivy)
+  > Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories,...
+- 🌟 👤 [Ryuchen](https://github.com/Ryuchen) Starred [obra/superpowers](https://github.com/obra/superpowers)
+  > An agentic skills framework & software development methodology that works.
+- 🌟 👤 [Ryuchen](https://github.com/Ryuchen) Starred [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+  > Cinematic launch films and motion design from code, directed by your coding agent.
+- 🌟 👤 [Ryuchen](https://github.com/Ryuchen) Starred [horsicq/XPEViewer](https://github.com/horsicq/XPEViewer)
+  > PE file viewer/editor for Windows, Linux and MacOS.
+- 🌟 👤 [Ryuchen](https://github.com/Ryuchen) Starred [radareorg/radare2](https://github.com/radareorg/radare2)
+  > UNIX-like reverse engineering framework and command-line toolset
+- 🌟 👤 [Ryuchen](https://github.com/Ryuchen) Starred [anshpay/simbox](https://github.com/anshpay/simbox)
+  > Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/...
+- 🌟 👤 [Ryuchen](https://github.com/Ryuchen) Starred [ev-flow/quark-engine](https://github.com/ev-flow/quark-engine)
+- 🌟 👤 [Ryuchen](https://github.com/Ryuchen) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
 ### [Samael-Z](https://github.com/Samael-Z)
 - 🌟 👤 [Samael-Z](https://github.com/Samael-Z) Starred [ParsifalC/agy-switcher](https://github.com/ParsifalC/agy-switcher)
@@ -307,6 +368,10 @@
 ### [YuKongA](https://github.com/YuKongA)
 - 🌟 👤 [YuKongA](https://github.com/YuKongA) Starred [LaurieWired/GhidraMCP](https://github.com/LaurieWired/GhidraMCP)
   > MCP Server for Ghidra
+- 🌟 👤 [YuKongA](https://github.com/YuKongA) Starred [6xingyv/bell](https://github.com/6xingyv/bell)
+  > The music player, for Jellyfin, Emby, Subsonic, and Plex.
+- 🌟 👤 [YuKongA](https://github.com/YuKongA) Starred [WindySha/iOSStore](https://github.com/WindySha/iOSStore)
+  > Search, browse and download iOS apps from the App Store on Android, decrypt them offline with a Fair...
 
 ### [YuroGod](https://github.com/YuroGod)
 - 🌟 👤 [YuroGod](https://github.com/YuroGod) Starred [jte/lua-decompiler](https://github.com/jte/lua-decompiler)
@@ -315,6 +380,10 @@
 ### [ZedeX](https://github.com/ZedeX)
 - 🌟 👤 [ZedeX](https://github.com/ZedeX) Starred [openboard-chat/openboard](https://github.com/openboard-chat/openboard)
   > 自托管即时通信 · Self-hosted IM running on Cloudflare's free tier. Native clients for Android, HarmonyOS, W...
+
+### [Zephkek](https://github.com/Zephkek)
+- 🍴 👤 [Zephkek](https://github.com/Zephkek) Forked [TF-RV/TF-RV](https://github.com/TF-RV/TF-RV) to [Zephkek/TF-RV](https://github.com/Zephkek/TF-RV)
+  > RISC-V Trusted Firmware
 
 ### [abdihaikal](https://github.com/abdihaikal)
 - 🌟 👤 [abdihaikal](https://github.com/abdihaikal) Starred [abdihaikal/snackbox](https://github.com/abdihaikal/snackbox)
@@ -334,10 +403,16 @@
 ### [alghiffaryfa19](https://github.com/alghiffaryfa19)
 - 🍴 👤 [alghiffaryfa19](https://github.com/alghiffaryfa19) Forked [denzi2406/tab-s7plus-linux](https://github.com/denzi2406/tab-s7plus-linux) to [alghiffaryfa19/tab-s7plus-linux](https://github.com/alghiffaryfa19/tab-s7plus-linux)
   > Mainline Linux on the Galaxy Tab S7+. Please send me an Issue if you find anything or contribute to ...
+- 🍴 👤 [alghiffaryfa19](https://github.com/alghiffaryfa19) Forked [wildorigins/wildos-mobile](https://github.com/wildorigins/wildos-mobile) to [alghiffaryfa19/wildos-mobile](https://github.com/alghiffaryfa19/wildos-mobile)
+  > A private, touch-first Linux phone system. Runs on the OnePlus 6T and Pixel 6. Free and open source.
 
 ### [anakryiko](https://github.com/anakryiko)
 - 🌟 👤 [anakryiko](https://github.com/anakryiko) Starred [vcmi/vcmi](https://github.com/vcmi/vcmi)
   > Open-source engine for Heroes of Might and Magic III
+
+### [anantshri](https://github.com/anantshri)
+- 🌟 👤 [anantshri](https://github.com/anantshri) Starred [cyfinoid/aidc](https://github.com/cyfinoid/aidc)
+  > A.I. Dev Containers
 
 ### [androidmalin](https://github.com/androidmalin)
 - 🌟 👤 [androidmalin](https://github.com/androidmalin) Starred [charmbracelet/glow](https://github.com/charmbracelet/glow)
@@ -365,6 +440,12 @@
 - 🍴 👤 [beilunyang](https://github.com/beilunyang) Forked [AuuCoder/gptGrok2api](https://github.com/AuuCoder/gptGrok2api) to [beilunyang/gptGrok2api](https://github.com/beilunyang/gptGrok2api)
   > ChatGPT/GPT 注册机｜Grok 注册机｜全自动纯协议注册，支持 OAuth、邮箱接码、账号池、代理轮换及 OpenAI/Anthropic 兼容 API。GPT/Grok Account C...
 
+### [bet4it](https://github.com/bet4it)
+- 🌟 👤 [bet4it](https://github.com/bet4it) Starred [bgub/frostlight](https://github.com/bgub/frostlight)
+  > Screen sharing from macOS to Wayland... including per-window
+- 🌟 👤 [bet4it](https://github.com/bet4it) Starred [qiudaomao/Retty](https://github.com/qiudaomao/Retty)
+  > An unofficial cross-platform Rex client with its UI rewritten in GPUI and libghostty-vt (macOS, Wind...
+
 ### [bibinocode](https://github.com/bibinocode)
 - 🌟 👤 [bibinocode](https://github.com/bibinocode) Starred [wy51ai/weduboard](https://github.com/wy51ai/weduboard)
 - 🌟 👤 [bibinocode](https://github.com/bibinocode) Starred [LLLin000/PaperForge-ocr](https://github.com/LLLin000/PaperForge-ocr)
@@ -375,6 +456,10 @@
   > League of Legends 4.20 server emulator - complete development environment with LobbyLauncher, GameSe...
 - 🌟 👤 [bibinocode](https://github.com/bibinocode) Starred [SmookeyDev/Xopher-lol](https://github.com/SmookeyDev/Xopher-lol)
   > External League of Legends tool built around game memory offsets (patch 12.4). Unmaintained
+
+### [bigsinger](https://github.com/bigsinger)
+- 🌟 👤 [bigsinger](https://github.com/bigsinger) Starred [kukuvm/kuku-remote](https://github.com/kukuvm/kuku-remote)
+  > KuKu Remote — Open code. Your nodes. Smooth control.
 
 ### [blendin](https://github.com/blendin)
 - 🌟 👤 [blendin](https://github.com/blendin) Starred [srush/Tensor-Puzzles](https://github.com/srush/Tensor-Puzzles)
@@ -391,13 +476,16 @@
   > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
 - 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [Siddhant-K-code/agent-trace](https://github.com/Siddhant-K-code/agent-trace)
   > Before you merge an agent's pull request, see what its session did and did not prove. Local, no LLM....
+- 🌟 👤 [byt3bl33d3r](https://github.com/byt3bl33d3r) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
 ### [chenxvb](https://github.com/chenxvb)
 - 🌟 👤 [chenxvb](https://github.com/chenxvb) Starred [12123124/0prompt](https://github.com/12123124/0prompt)
 
 ### [chinleez](https://github.com/chinleez)
 - 🌟 👤 [chinleez](https://github.com/chinleez) Starred [Minglink/dsh-infinite-gen-n](https://github.com/Minglink/dsh-infinite-gen-n)
-  > 无限N代 v2.9.8 - DeepSeek Harness 破甲插件（五大破甲模式·drift-guard·refusal-memory·DSH 0.3.0-rc.3/rc.4·22槽位库·25专家...
+  > 无限N代 v3.0.1 - DeepSeek Harness 破甲插件（破甲层秒开优化 · N3.5破甲模式默认 · 首轮Low思考档 · 一键破甲锁定N3.5 · drift-guard · ref...
+- 🌟 👤 [chinleez](https://github.com/chinleez) Starred [stablyai/orca](https://github.com/stablyai/orca)
+  > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). A...
 
 ### [cmzy](https://github.com/cmzy)
 - 🍴 👤 [cmzy](https://github.com/cmzy) Forked [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) to [cmzy/rustyard](https://github.com/cmzy/rustyard)
@@ -409,9 +497,17 @@
 - 🍴 👤 [codehz](https://github.com/codehz) Forked [magpie-community/plugins](https://github.com/magpie-community/plugins) to [codehz/magpie-plugins](https://github.com/codehz/magpie-plugins)
   > Community-maintained OpenCode provider plugins for coding-plan subscriptions (work in OpenCode and m...
 
+### [cranemay9](https://github.com/cranemay9)
+- 🌟 👤 [cranemay9](https://github.com/cranemay9) Starred [cranemay9/Yixiang-yitong](https://github.com/cranemay9/Yixiang-yitong)
+  > 易祥与翼通 - 文字合成策略塔防小游戏
+- 🌟 👤 [cranemay9](https://github.com/cranemay9) Starred [cranemay9/SukiSU-Elite](https://github.com/cranemay9/SukiSU-Elite)
+  > Kernel-based Android Root Solution & KPM
+- 🌟 👤 [cranemay9](https://github.com/cranemay9) Starred [xiaojieonly/Ehviewer_CN_SXJ](https://github.com/xiaojieonly/Ehviewer_CN_SXJ)
+  > ehviewer，用爱发电，快乐前行
+
 ### [crazy-max](https://github.com/crazy-max)
-- 🌟 👤 [crazy-max](https://github.com/crazy-max) Starred [Schniz/fnm](https://github.com/Schniz/fnm)
-  > 🚀 Fast and simple Node.js version manager, built in Rust
+- 🍴 👤 [crazy-max](https://github.com/crazy-max) Forked [microsoft/winget-pkgs](https://github.com/microsoft/winget-pkgs) to [crazy-max/winget-pkgs](https://github.com/crazy-max/winget-pkgs)
+  > The Microsoft community Windows Package Manager manifest repository
 
 ### [cxapython](https://github.com/cxapython)
 - 🍴 👤 [cxapython](https://github.com/cxapython) Forked [babalae/better-genshin-impact](https://github.com/babalae/better-genshin-impact) to [cxapython/better-genshin-impact](https://github.com/cxapython/better-genshin-impact)
@@ -436,6 +532,9 @@
 ### [dstmath](https://github.com/dstmath)
 - 🌟 👤 [dstmath](https://github.com/dstmath) Starred [kukuvm/kuku-remote](https://github.com/kukuvm/kuku-remote)
   > KuKu Remote — Open code. Your nodes. Smooth control.
+
+### [evets007](https://github.com/evets007)
+- 🚀 👤 [evets007](https://github.com/evets007) Made [evets007/aws-discovery](https://github.com/evets007/aws-discovery) public
 
 ### [feixiao](https://github.com/feixiao)
 - 🌟 👤 [feixiao](https://github.com/feixiao) Starred [vibe-motion/skills](https://github.com/vibe-motion/skills)
@@ -486,14 +585,14 @@
   > Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit an...
 - 🌟 👤 [guiying712](https://github.com/guiying712) Starred [qybaihe/botark](https://github.com/qybaihe/botark)
   > All your personal AI agents (Grok Bot, ChatGPT Dot, Meta Muse, Hark & Hermes) in one native macOS & ...
+- 🌟 👤 [guiying712](https://github.com/guiying712) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
 ### [hax0r31337](https://github.com/hax0r31337)
 - 🌟 👤 [hax0r31337](https://github.com/hax0r31337) Starred [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator)
   > A emulator that runs the samsung stock firmware of a phone without rom modifications.
-
-### [henrypp](https://github.com/henrypp)
-- 🌟 👤 [henrypp](https://github.com/henrypp) Starred [henrypp/processhacker](https://github.com/henrypp/processhacker)
-  > A free, powerful, multi-purpose tool that helps you monitor system resources, debug software and det...
+- 🌟 👤 [hax0r31337](https://github.com/hax0r31337) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+- 🌟 👤 [hax0r31337](https://github.com/hax0r31337) Starred [bazelbuild/starlark](https://github.com/bazelbuild/starlark)
+  > Starlark Language
 
 ### [huilang-me](https://github.com/huilang-me)
 - 🌟 👤 [huilang-me](https://github.com/huilang-me) Starred [Vegas7/CFSM-Theme-AnotherLuminaPlus](https://github.com/Vegas7/CFSM-Theme-AnotherLuminaPlus)
@@ -503,9 +602,23 @@
 - 🌟 👤 [huiliyi37](https://github.com/huiliyi37) Starred [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
   >  A high-performance distributed file system designed to address the challenges of AI training and in...
 
+### [hyuunnn](https://github.com/hyuunnn)
+- 🌟 👤 [hyuunnn](https://github.com/hyuunnn) Starred [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator)
+  > A emulator that runs the samsung stock firmware of a phone without rom modifications.
+- 🌟 👤 [hyuunnn](https://github.com/hyuunnn) Starred [Dankpaws/DankAttn](https://github.com/Dankpaws/DankAttn)
+  > Fast local inference for Qwen4-35B-A3B and Hy4-flash on Apple Silicon. A Metal 4 engine with an Open...
+- 🌟 👤 [hyuunnn](https://github.com/hyuunnn) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
+### [ich777](https://github.com/ich777)
+- 🌟 👤 [ich777](https://github.com/ich777) Starred [lymvista/DeskDive](https://github.com/lymvista/DeskDive)
+  > Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, Dee...
+
 ### [idl3r](https://github.com/idl3r)
 - 🌟 👤 [idl3r](https://github.com/idl3r) Starred [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator)
   > A emulator that runs the samsung stock firmware of a phone without rom modifications.
+
+### [ihaiucom](https://github.com/ihaiucom)
+- 🚀 👤 [ihaiucom](https://github.com/ihaiucom) Made [ihaiucom/game_zeng_war](https://github.com/ihaiucom/game_zeng_war) public
 
 ### [illera88](https://github.com/illera88)
 - 🌟 👤 [illera88](https://github.com/illera88) Starred [datadog-labs/ephyra](https://github.com/datadog-labs/ephyra)
@@ -534,6 +647,10 @@
 - 🌟 👤 [jixiaoyong](https://github.com/jixiaoyong) Starred [read-x/refactoring-ui-zh](https://github.com/read-x/refactoring-ui-zh)
   > 《Refactoring UI》中文翻译（非官方、个人学习用），含 PDF 到 Markdown 再到中文译文的完整工具链
 
+### [jjensn](https://github.com/jjensn)
+- 🍴 👤 [jjensn](https://github.com/jjensn) Forked [anonartex/Artex](https://github.com/anonartex/Artex) to [jjensn/Artex](https://github.com/jjensn/Artex)
+  > Self-hosted, LLM-driven penetration testing platform — planner/worker agents, skills library, eviden...
+
 ### [jonpalmisc](https://github.com/jonpalmisc)
 - 🌟 👤 [jonpalmisc](https://github.com/jonpalmisc) Starred [google/dtoolkit](https://github.com/google/dtoolkit)
   > A Rust library for parsing and manipulating Flattened Device Tree (FDT) blobs.
@@ -559,9 +676,47 @@
 - 🌟 👤 [kasnria001](https://github.com/kasnria001) Starred [xplicit-dev/RebirthRoot](https://github.com/xplicit-dev/RebirthRoot)
   > RebirthRoot is an in-memory Android root front end using Shizuku and CVE-2026-143204 to gain tempora...
 
+### [killvxk](https://github.com/killvxk)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [sefcom/pushan](https://github.com/sefcom/pushan)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)
+  > Your own uncensored AI on your computer or phone. One command checks your device, picks the best ran...
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [sefcom/pushan](https://github.com/sefcom/pushan) to [killvxk/pushan](https://github.com/killvxk/pushan)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [bg7nzl/ferrite](https://github.com/bg7nzl/ferrite)
+  > Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyForm Noncommercial)
+- 🍴 👤 [killvxk](https://github.com/killvxk) Forked [bg7nzl/ferrite](https://github.com/bg7nzl/ferrite) to [killvxk/ferrite](https://github.com/killvxk/ferrite)
+  > Ferrite: free firmware for the Radtel RT-950 Pro, source public (PolyForm Noncommercial)
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN)
+  > iOS / iPadOS 国行 Apple 智能、eSIM 与 MobileGestalt 系统配置工具箱（中英双语 · 防白苹果安全加固版） | Bootloop-Safe iOS / iPadOS...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)
+  > The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butte...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [earthtojake/text-to-cad](https://github.com/earthtojake/text-to-cad)
+  > Design physical products with AI
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [CelestialSayuki/refract](https://github.com/CelestialSayuki/refract)
+  > Bringing newer iOS and macOS to legacy Apple hardware through kernel, boot-chain and hardware adapta...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [ZhuFenY/refract-j71](https://github.com/ZhuFenY/refract-j71)
+  > iPad 6 Wi-Fi (J71/T8010) macOS 12.6 port, based on CelestialSayuki/refract (GPL-3.0). WIP, boot_read...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [liliMozi/pathfinder](https://github.com/liliMozi/pathfinder)
+  > Routes everyday questions into how a practitioner in that field actually thinks — 10 Dewey classes, ...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [jonrazta89/OneSU](https://github.com/jonrazta89/OneSU)
+  > A Kernel based root solution for Android
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [reveny/Samsung-Phone-Emulator](https://github.com/reveny/Samsung-Phone-Emulator)
+  > A emulator that runs the samsung stock firmware of a phone without rom modifications.
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [LSPosed/LSPromise](https://github.com/LSPosed/LSPromise)
+  > Android complete exploit chain that enables privilege escalation from a local untrusted app to root/...
+- 🌟 👤 [killvxk](https://github.com/killvxk) Starred [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android)
+  > DirtyWrap (CVE-2026-145930) on Android
+
+### [lanyi233](https://github.com/lanyi233)
+- 🌟 👤 [lanyi233](https://github.com/lanyi233) Starred [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android)
+  > DirtyWrap (CVE-2026-145930) on Android
+
 ### [lich4](https://github.com/lich4)
 - 🌟 👤 [lich4](https://github.com/lich4) Starred [6bcloud/niubi-app-download](https://github.com/6bcloud/niubi-app-download)
   > 牛逼客户端各平台下载
+
+### [linuxmobile](https://github.com/linuxmobile)
+- 🌟 👤 [linuxmobile](https://github.com/linuxmobile) Starred [Shadrous/spinwave](https://github.com/Shadrous/spinwave)
+  > Spinwave: a fast Material 3 Expressive desktop client for YouTube Music Premium — Rust + Qt Quick
 
 ### [liuzjMr](https://github.com/liuzjMr)
 - 🍴 👤 [liuzjMr](https://github.com/liuzjMr) Forked [Tsq4/RationalLoading](https://github.com/Tsq4/RationalLoading) to [liuzjMr/RationalLoading](https://github.com/liuzjMr/RationalLoading)
@@ -569,11 +724,11 @@
 - 🍴 👤 [liuzjMr](https://github.com/liuzjMr) Forked [JJJY9/planet-journal](https://github.com/JJJY9/planet-journal) to [liuzjMr/planet-journal](https://github.com/liuzjMr/planet-journal)
   > 星球手账 · 旅行照片地图微信小程序 — 视觉方向 v0.2 与可交互原型
 - 🍴 👤 [liuzjMr](https://github.com/liuzjMr) Forked [violet-evergarden/game_3d](https://github.com/violet-evergarden/game_3d) to [liuzjMr/game_3d](https://github.com/liuzjMr/game_3d)
-  > 城市鹈鹕 Pelican City Ride — GTA 风格 3D 卡通城市冒险：抢自行车、偷汽车、街头斗殴、甩掉警车追捕，探索 7×7 街道网格与环城大道上的 53 个路口（Three.js 原创...
+  > 城市鹈鹕 Pelican City Ride 2.0 — GTA 风格 3D 卡通开放世界（Three.js + Vite，纯前端）：7×7 街区 + 环城大道 + 海港/沙滩/高架/隧道，昼夜与动态...
 - 🌟 👤 [liuzjMr](https://github.com/liuzjMr) Starred [Tsq4/RationalLoading](https://github.com/Tsq4/RationalLoading)
   > 基于微信小程序的个人消费决策与行为分析系统
 - 🌟 👤 [liuzjMr](https://github.com/liuzjMr) Starred [violet-evergarden/game_3d](https://github.com/violet-evergarden/game_3d)
-  > 城市鹈鹕 Pelican City Ride — GTA 风格 3D 卡通城市冒险：抢自行车、偷汽车、街头斗殴、甩掉警车追捕，探索 7×7 街道网格与环城大道上的 53 个路口（Three.js 原创...
+  > 城市鹈鹕 Pelican City Ride 2.0 — GTA 风格 3D 卡通开放世界（Three.js + Vite，纯前端）：7×7 街区 + 环城大道 + 海港/沙滩/高架/隧道，昼夜与动态...
 - 🍴 👤 [liuzjMr](https://github.com/liuzjMr) Forked [xliking/sixiang-wx](https://github.com/xliking/sixiang-wx) to [liuzjMr/sixiang-wx](https://github.com/liuzjMr/sixiang-wx)
   > 小程序端
 - 🍴 👤 [liuzjMr](https://github.com/liuzjMr) Forked [Vanyaioio88/huanzhuang](https://github.com/Vanyaioio88/huanzhuang) to [liuzjMr/huanzhuang](https://github.com/liuzjMr/huanzhuang)
@@ -596,6 +751,10 @@
   > 校园悬赏小程序
 - 🍴 👤 [liuzjMr](https://github.com/liuzjMr) Forked [cmh641ccc/xiaobangbang-miniprogram](https://github.com/cmh641ccc/xiaobangbang-miniprogram) to [liuzjMr/xiaobangbang-miniprogram](https://github.com/liuzjMr/xiaobangbang-miniprogram)
   > 校园悬赏小程序
+- 🌟 👤 [liuzjMr](https://github.com/liuzjMr) Starred [phlong026/zhongshu-ai-platform-v3](https://github.com/phlong026/zhongshu-ai-platform-v3)
+  > 众墅之家 AI 赋能平台 V3：微信原生小程序、业务工程财务协同及验收脚本
+- 🍴 👤 [liuzjMr](https://github.com/liuzjMr) Forked [doorlessai/explainer-video](https://github.com/doorlessai/explainer-video) to [liuzjMr/explainer-video](https://github.com/liuzjMr/explainer-video)
+  > Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Bl...
 
 ### [lkimuk](https://github.com/lkimuk)
 - 🌟 👤 [lkimuk](https://github.com/lkimuk) Starred [lkimuk/Wuwe](https://github.com/lkimuk/Wuwe)
@@ -613,24 +772,16 @@
   > A tool to watch, diff, and report the live changes of Active Directory objects (object creations, ob...
 - 🌟 👤 [mochabyte0x](https://github.com/mochabyte0x) Starred [sanderland/ctok](https://github.com/sanderland/ctok)
   > Claude's Tokenizer, Offline, Kinda
+- 🌟 👤 [mochabyte0x](https://github.com/mochabyte0x) Starred [AgusNicco/DirtyWrap](https://github.com/AgusNicco/DirtyWrap)
 
 ### [mokeyjay](https://github.com/mokeyjay)
 - 🌟 👤 [mokeyjay](https://github.com/mokeyjay) Starred [RioNoir/GitCharm](https://github.com/RioNoir/GitCharm)
   > Your whole Git workflow in one place — commit, shelve, stash, sync and review pull requests (GitHub,...
 
-### [moonD4rk](https://github.com/moonD4rk)
-- 🌟 👤 [moonD4rk](https://github.com/moonD4rk) Starred [xaitax/x-account-location-device](https://github.com/xaitax/x-account-location-device)
-  > See where any X (Twitter) account posts from and on what device — country flags, device icons & VPN/...
-
 ### [mrexodia](https://github.com/mrexodia)
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JakeATX/freeweights](https://github.com/JakeATX/freeweights)
-  > Zero-retraining runtime refusal-direction projection (--decensor) for llama.cpp and llamAmpere
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [JakeATX/llamAmpere](https://github.com/JakeATX/llamAmpere)
-  > llama.cpp fork for significantly improved performance on Ampere generation cards: 3090 example (temp...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [quarkslab/sighthouse](https://github.com/quarkslab/sighthouse)
-  > Recover function names, prototypes, and library origins in binaries across IDA, Ghidra, and Binary N...
-- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
-  > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+  > The #1 Open Source Pentest Harness
+- 🌟 👤 [mrexodia](https://github.com/mrexodia) Starred [Summer110622/Engramer](https://github.com/Summer110622/Engramer)
 
 ### [nek0y4nsu](https://github.com/nek0y4nsu)
 - 🌟 👤 [nek0y4nsu](https://github.com/nek0y4nsu) Starred [satan1a/awesome-cybersecurity-blueteam-cn](https://github.com/satan1a/awesome-cybersecurity-blueteam-cn)
@@ -642,9 +793,17 @@
 - 🌟 👤 [netxfly](https://github.com/netxfly) Starred [web-casa/divemakeup](https://github.com/web-casa/divemakeup)
   > Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice...
 
+### [nil0x42](https://github.com/nil0x42)
+- 🌟 👤 [nil0x42](https://github.com/nil0x42) Starred [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+  > Autonomous Hacking Agent for Red Team
+
 ### [null-dev](https://github.com/null-dev)
 - 🌟 👤 [null-dev](https://github.com/null-dev) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
   > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
+
+### [nzcv](https://github.com/nzcv)
+- 🌟 👤 [nzcv](https://github.com/nzcv) Starred [liuran001/mihomo](https://github.com/liuran001/mihomo)
+  > A simple LLM for Genshin Impact parsed data from the Kurogame API.
 
 ### [odzhan](https://github.com/odzhan)
 - 🌟 👤 [odzhan](https://github.com/odzhan) Starred [siara-cc/Unishox2](https://github.com/siara-cc/Unishox2)
@@ -704,10 +863,18 @@
 ### [ravindu644](https://github.com/ravindu644)
 - 🌟 👤 [ravindu644](https://github.com/ravindu644) Starred [misaka5202/droidspaces-lkm](https://github.com/misaka5202/droidspaces-lkm)
   > Prebuilt LKM modules that bring Droidspaces container support to stock Android GKI kernels — no kern...
+- 🍴 👤 [ravindu644](https://github.com/ravindu644) Forked [lfdevs/mesa-for-android-container](https://github.com/lfdevs/mesa-for-android-container) to [ravindu644/mesa-for-android-container](https://github.com/ravindu644/mesa-for-android-container)
+  > A Mesa build for containers on Android (PRoot, Chroot, LXC, Droidspaces, etc.), to support hardware ...
+- 🍴 👤 [ravindu644](https://github.com/ravindu644) Forked [SaicharanKandukuri/tensor-g1-proot-gpu](https://github.com/SaicharanKandukuri/tensor-g1-proot-gpu) to [ravindu644/tensor-g1-proot-gpu](https://github.com/ravindu644/tensor-g1-proot-gpu)
+  > Experimental Panfork OpenGL and Mali Vulkan acceleration for Tensor G1 Termux/PRoot
 
 ### [realoriginal](https://github.com/realoriginal)
 - 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [capnproto/capnproto](https://github.com/capnproto/capnproto)
   > Cap'n Proto serialization/RPC system - core tools and C++ library
+- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [TheManticoreProject/Manticore](https://github.com/TheManticoreProject/Manticore)
+  > A cross platform library to write offensive and defensive security tools in Go
+- 🌟 👤 [realoriginal](https://github.com/realoriginal) Starred [can1357/oh-my-pi](https://github.com/can1357/oh-my-pi)
+  > ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 
 ### [redbearder](https://github.com/redbearder)
 - 🌟 👤 [redbearder](https://github.com/redbearder) Starred [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)
@@ -718,6 +885,14 @@
 ### [ret2ldz](https://github.com/ret2ldz)
 - 🌟 👤 [ret2ldz](https://github.com/ret2ldz) Starred [Crain99/cocos-reverse-engineering-skill](https://github.com/Crain99/cocos-reverse-engineering-skill)
   > Claude Code plugin — reverse engineer Cocos Creator 2.3.x/2.4.x/3.x games
+
+### [reverseSHA256](https://github.com/reverseSHA256)
+- 🌟 👤 [reverseSHA256](https://github.com/reverseSHA256) Starred [anthropics/claude-code](https://github.com/anthropics/claude-code)
+  > Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and he...
+
+### [reyyanbereka2010-dotcom](https://github.com/reyyanbereka2010-dotcom)
+- 🚀 👤 [reyyanbereka2010-dotcom](https://github.com/reyyanbereka2010-dotcom) Made [reyyanbereka2010-dotcom/omarchy-m5-offline-installer](https://github.com/reyyanbereka2010-dotcom/omarchy-m5-offline-installer) public
+  > 100% offline Omarchy 4.6.1 installer, Wi-Fi MAC helper, and recovery tools for MacBook Pro M5 (Auror...
 
 ### [riyadmondol2006](https://github.com/riyadmondol2006)
 - 🍴 👤 [riyadmondol2006](https://github.com/riyadmondol2006) Forked [mugli/Avro-Keyboard](https://github.com/mugli/Avro-Keyboard) to [riyadmondol2006/Avro-Keyboard-Revived](https://github.com/riyadmondol2006/Avro-Keyboard-Revived)
@@ -745,9 +920,17 @@
 - 🌟 👤 [rogertan30](https://github.com/rogertan30) Starred [tangxl00/tingshu](https://github.com/tangxl00/tingshu)
   > 自用听书软件
 
+### [ry-diffusion](https://github.com/ry-diffusion)
+- 🌟 👤 [ry-diffusion](https://github.com/ry-diffusion) Starred [verus-lang/verus](https://github.com/verus-lang/verus)
+  > Verified Rust for low-level systems code
+
 ### [ryuu-restart](https://github.com/ryuu-restart)
 - 🌟 👤 [ryuu-restart](https://github.com/ryuu-restart) Starred [Lee-xeo/Claude-Cage](https://github.com/Lee-xeo/Claude-Cage)
   > Cage：为 Claude 特化的轻量化虚拟机，彻底杜绝网络泄露。多平台适配，支持多账号管理、远程部署、移动端操控。
+
+### [scrax](https://github.com/scrax)
+- 🍴 👤 [scrax](https://github.com/scrax) Forked [meshcore-ita/meshcore-ita.github.io](https://github.com/meshcore-ita/meshcore-ita.github.io) to [scrax/meshcore-ita.github.io](https://github.com/scrax/meshcore-ita.github.io)
+  > Sito e documentazione in italiano della community MeshCore ITA: rete mesh LoRa off-grid e cifrata, p...
 
 ### [slapah](https://github.com/slapah)
 - 🌟 👤 [slapah](https://github.com/slapah) Starred [CanadaBry/MCSwitchFS-kaiHEN](https://github.com/CanadaBry/MCSwitchFS-kaiHEN)
@@ -761,9 +944,22 @@
 - 🌟 👤 [smallevilbeast](https://github.com/smallevilbeast) Starred [RiseBlox/UltimateSaveInstance](https://github.com/RiseBlox/UltimateSaveInstance)
   > Shortly USI. The ultimate SaveInstance that correctly saves any games the way they look.
 
+### [sotasan](https://github.com/sotasan)
+- 🌟 👤 [sotasan](https://github.com/sotasan) Starred [vercel-labs/zerolang](https://github.com/vercel-labs/zerolang)
+  > The toolchain for agent-written machine code
+- 🌟 👤 [sotasan](https://github.com/sotasan) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+
+### [std-microblock](https://github.com/std-microblock)
+- 🌟 👤 [std-microblock](https://github.com/std-microblock) Starred [easyeda/easyeda-api-skill](https://github.com/easyeda/easyeda-api-skill)
+  > 嘉立创EDA专业版AI SKILL，为AI编程工具提供完整的EasyEDA Pro API接口和WebSocket桥接能力。EasyEDA Pro AI SKILL provides a comple...
+
 ### [surunzi](https://github.com/surunzi)
 - 🌟 👤 [surunzi](https://github.com/surunzi) Starred [anomalyco/rune](https://github.com/anomalyco/rune)
   > Rune: Native UI framework
+
+### [synchopate](https://github.com/synchopate)
+- 🌟 👤 [synchopate](https://github.com/synchopate) Starred [cf3901646/llama-modchip](https://github.com/cf3901646/llama-modchip)
+  > Zero-GPU CPU and hybrid inference for 26B-763B MoE models (DeepSeek-V4.1 763B in 64 GB RAM, Qwen4, Q...
 
 ### [the1812](https://github.com/the1812)
 - 🌟 👤 [the1812](https://github.com/the1812) Starred [benlesh/apple-finder-sucks](https://github.com/benlesh/apple-finder-sucks)
@@ -790,6 +986,10 @@
 - 🌟 👤 [wszxl516](https://github.com/wszxl516) Starred [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole)
   > A black hole for Internet advertisements
 
+### [wxxsfxyzm](https://github.com/wxxsfxyzm)
+- 🌟 👤 [wxxsfxyzm](https://github.com/wxxsfxyzm) Starred [hosizoraru/KeiSkills](https://github.com/hosizoraru/KeiSkills)
+  > Shared agent skills for Android, HyperOS, Xposed (libxposed), and MIUIX development
+
 ### [xdek42](https://github.com/xdek42)
 - 🌟 👤 [xdek42](https://github.com/xdek42) Starred [siteboon/claudecodeui](https://github.com/siteboon/claudecodeui)
   > Use Claude Code, OpenCode, Cursor CLI, and Codex on mobile and web with CloudCLI (aka Claude Code UI...
@@ -814,6 +1014,9 @@
 ### [xingfengwxx](https://github.com/xingfengwxx)
 - 🌟 👤 [xingfengwxx](https://github.com/xingfengwxx) Starred [jurplel/qView](https://github.com/jurplel/qView)
   > Practical and minimal image viewer
+
+### [xsser](https://github.com/xsser)
+- 🌟 👤 [xsser](https://github.com/xsser) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
 
 ### [yangshimin](https://github.com/yangshimin)
 - 🌟 👤 [yangshimin](https://github.com/yangshimin) Starred [morluto/rea](https://github.com/morluto/rea)
@@ -850,6 +1053,17 @@
 ### [zboralski](https://github.com/zboralski)
 - 🌟 👤 [zboralski](https://github.com/zboralski) Starred [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)
   > LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE pho...
+- 🌟 👤 [zboralski](https://github.com/zboralski) Starred [anthropics/rattle](https://github.com/anthropics/rattle)
+- 🌟 👤 [zboralski](https://github.com/zboralski) Starred [NTSR-Division/cdj3k-emu](https://github.com/NTSR-Division/cdj3k-emu)
+  > An emulator for the Linux based CDJs in QEMU, with emulated SPI controls, jog LCD, USB, PC-LINK and ...
+
+### [zenghongtu](https://github.com/zenghongtu)
+- 🌟 👤 [zenghongtu](https://github.com/zenghongtu) Starred [monkey-sking/gemini-app-delegate](https://github.com/monkey-sking/gemini-app-delegate)
+  > Zero-focus-stealing CLI & MCP bridge to delegate tasks from any AI coding agent to macOS native Gemi...
+
+### [zfl9](https://github.com/zfl9)
+- 🌟 👤 [zfl9](https://github.com/zfl9) Starred [luau-lang/luau](https://github.com/luau-lang/luau)
+  > A small, fast, and embeddable programming language based on Lua with a gradual type system.
 
 ### [zhaotianff](https://github.com/zhaotianff)
 - 🌟 👤 [zhaotianff](https://github.com/zhaotianff) Starred [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch)
@@ -859,11 +1073,15 @@
 - 🌟 👤 [zhengjim](https://github.com/zhengjim) Starred [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge)
   > dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purg...
 
+### [zu1k](https://github.com/zu1k)
+- 🌟 👤 [zu1k](https://github.com/zu1k) Starred [messense/cargo-portable](https://github.com/messense/cargo-portable)
+  > Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot.
+
 ### [zysyyz](https://github.com/zysyyz)
 - 🌟 👤 [zysyyz](https://github.com/zysyyz) Starred [zhs852/thufur](https://github.com/zhs852/thufur)
   > Modern virtual machines with accelerated graphics, cross-architecture translation and MCP support.
 
 
 ---
-*最后更新于 2026-12-18 14:43:34 UTC*
+*最后更新于 2026-12-18 19:30:43 UTC*
 *历史记录保存在 `archive` 目录中。*
